@@ -1,2 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<resources/>
+<resources>
+  <string name="submit_dialog_title">提交崩溃报告</string>
+  <string name="submit_dialog_text">您想提交自动崩溃报告吗？</string>
+</resources>
