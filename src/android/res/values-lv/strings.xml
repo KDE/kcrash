@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="submit_dialog_title">Iesniegt avārijas ziņojumu</string>
+  <string name="submit_dialog_text">Vai vēlaties iesniegt automātisku avārijas ziņojumu?</string>
+</resources>
