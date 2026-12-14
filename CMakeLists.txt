@@ -60,7 +60,7 @@ add_feature_info("Core Pattern Raising"
 
 ecm_set_disabled_deprecation_versions(
     QT 6.11.0
-    KF 6.32.0
+    KF 6.33.0
 )
 
 if(ANDROID)
